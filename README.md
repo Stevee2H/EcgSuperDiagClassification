@@ -1,6 +1,6 @@
 # EcgSuperDiagClassification
 
-Dataset taken from:
+Training dataset for model taken from:
 https://physionet.org/content/ptb-xl/1.0.3/
 
 
